@@ -1,0 +1,39 @@
+AUDISON VOLUME - mini app de teste (so o volume)
+
+O QUE FAZ
+Abre o DSP Audison AP5.9 bit pelo cabo OTG e envia o comando de volume
+(de -60 dB a 0 dB, em passos de 0,5 dB). Comeca em -30 dB e so envia
+quando voce solta o controle.
+
+COMO GERAR O APK (na nuvem, gratis)
+1. Crie uma conta gratis em github.com (botao Sign up).
+2. Clique em New repository. De o nome audison-volume. Deixe Private se
+   quiser. Clique em Create repository.
+3. Na pagina do repositorio, clique em "uploading an existing file".
+4. No computador, abra a pasta audison-volume (depois de extrair o zip).
+   Selecione TUDO que esta dentro dela, inclusive a pasta .github, e
+   arraste para a pagina do GitHub. Espere terminar de carregar.
+   Clique em Commit changes.
+5. Abra a aba Actions. Se aparecer um aviso, clique em "I understand my
+   workflows, go ahead and enable them". O trabalho "Build APK" comeca
+   sozinho. Leva de 3 a 6 minutos. Bolinha verde = deu certo.
+6. Clique na execucao, role ate o fim e baixe o arquivo AudisonVolume-apk
+   (em Artifacts). Extraia o zip: dentro esta o app-debug.apk.
+7. No celular, instale o app-debug.apk. O Android vai pedir para liberar
+   a instalacao de fontes desconhecidas. O Play Protect pode avisar que
+   o app nao e conhecido: e normal, porque voce mesmo gerou o app.
+
+COMO USAR
+1. Ligue o DSP (12 V), com a chave de preset em 0.
+2. Conecte o cabo do DSP ao celular com o adaptador OTG.
+3. Abra o app, toque em Conectar ao DSP e aceite a permissao.
+4. Com volume baixo no carro, mova o controle e solte.
+
+SE A PASTA .github NAO SUBIR
+No GitHub: Add file > Create new file. No nome, digite
+.github/workflows/build.yml  e cole o conteudo do arquivo build.yml que
+esta dentro da pasta .github/workflows. Depois clique em Commit changes.
+
+SE DER ERRO NA COMPILACAO
+Abra a execucao que ficou com bolinha vermelha, clique no passo
+"Compilar", copie o texto vermelho e mande para o Claude.
